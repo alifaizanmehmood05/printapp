@@ -1,0 +1,49 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  auto_size_text_field: ^2.2.4
+  cunning_document_scanner: ^1.3.1
+  cupertino_icons: ^1.0.8
+  file_picker: ^8.1.2
+  flutter:
+    sdk: flutter
+  flutter_colorpicker: ^1.1.0
+  flutter_contacts: ^1.1.7
+  google_fonts: ^6.2.1
+  image_cropper: ^9.1.0
+  image_picker: ^1.2.0
+  pdf: ^3.11.3
+  pdfx: ^2.6.0
+  permission_handler: ^12.0.1
+  printing: ^5.14.2
+  share_plus: ^10.0.2
+  shared_preferences: ^2.5.3
+  webview_flutter: ^4.13.0
+
+dev_dependencies:
+
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  # If you still want to keep custom fonts along with Google Fonts
+  fonts:
+    - family: Ubanto
+      fonts:
+        - asset: assets/fonts/ubunturegular.ttf
+          weight: 400
+        - asset: assets/fonts/ubuntubold.ttf
+          weight: 700
